@@ -1,0 +1,2 @@
+# Aljuan
+memori tentang SMK
